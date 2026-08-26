@@ -1,0 +1,3 @@
+from numpy.typing import NDArray
+
+def levenshtein(x: NDArray, y: NDArray, gamma: float = 0.0): ...
